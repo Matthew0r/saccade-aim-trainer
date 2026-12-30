@@ -1,0 +1,28 @@
+SACCADE AIM TRAINER - playing it in your browser
+==============================================
+
+Keep this folder together: index.html needs the img, s and f folders and
+the .json files next to it.
+
+Double-clicking index.html will NOT work. Browsers block a page opened
+straight from disk from loading the maps and sounds. Use one of these:
+
+OPTION A - VS Code (easiest on your computer)
+ 1. In VS Code: File > Open Folder > pick the "Saccade Aim Trainer" folder.
+ 2. Extensions (Ctrl+Shift+X), search "Live Server" (by Ritwick Dey), Install.
+ 3. Right-click index.html > "Open with Live Server".
+ 4. It opens in your browser at http://127.0.0.1:5500 . Play.
+ Edits you save in VS Code reload the page by themselves.
+
+OPTION B - Python (no install, if you have Python)
+ 1. Open a terminal in this folder.
+ 2. Run:  python -m http.server 8000
+ 3. Open http://localhost:8000 in your browser.
+
+OPTION C - a link you can open on any computer
+ Upload the whole folder (not the zip) to a free static host,
+ for example GitHub Pages, Netlify Drop or Cloudflare Pages.
+ It gives you a web address; nothing to install.
+
+Your settings and progress are saved per browser and per address,
+so they start fresh the first time you open a new copy.
